@@ -1,0 +1,12 @@
+out/
+*.class
+~$*
+.idea/
+.vscode/
+*.docx
+*.pdf
+out-test/
+*.bak
+*.lock
+.qlthi-*.tmp
+data/baocao_thongke.txt

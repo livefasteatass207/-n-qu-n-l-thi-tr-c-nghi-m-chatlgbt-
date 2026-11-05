@@ -1,0 +1,110 @@
+Kết quả Java 17 (bản đóng gói đã giải nén mới):
+PASS 1: Giữ khóa thư mục dữ liệu
+PASS 2: Không cho hai phiên cùng sửa thư mục
+PASS 3: Thoát phiên trước nhả khóa
+PASS 4: Mã sai bị từ chối tại constructor
+PASS 5: Tên rỗng bị từ chối
+PASS 6: Tín chỉ không hợp lệ bị từ chối
+PASS 7: Ngày sinh tương lai bị từ chối
+PASS 8: Email sai bị từ chối
+PASS 9: NaN bị từ chối
+PASS 10: Infinity bị từ chối
+PASS 11: Thời gian sai bị từ chối
+PASS 12: Đề rỗng bị từ chối
+PASS 13: Ngày lịch sai bị từ chối
+PASS 14: Mã định danh không thay đổi
+PASS 15: Sửa đối tượng trả về không sửa kho dữ liệu
+PASS 16: Danh sách chỉ đọc trả bản sao thực thể
+PASS 17: Không thay cấu trúc danh sách trả về
+PASS 18: Tìm kiếm cũng không lộ tham chiếu nội bộ
+PASS 19: Đối tượng đầu vào được sao chép
+PASS 20: Sửa danh sách lựa chọn ngoài không ảnh hưởng câu hỏi
+PASS 21: LuaChon bất biến
+PASS 22: Ký hiệu không liên tiếp bị từ chối
+PASS 23: Chấm điểm nhiều đáp án vẫn đúng
+PASS 24: Đúng/sai hỗ trợ tiếng Việt
+PASS 25: Công thức thống kê
+PASS 26: Bộ cộng dồn từ chối NaN
+PASS 27: Thêm lỗi ghi: false và không đổi bộ nhớ
+PASS 28: Sửa lỗi ghi không làm lệch bộ nhớ
+PASS 29: Xóa lỗi ghi không làm mất trong bộ nhớ
+PASS 30: File gốc giữ nguyên sau lỗi ghi
+PASS 31: Có thể lưu sau xử lý lỗi và đọc lại
+PASS 32: Bản sao lưu chứa đúng phiên bản trước
+PASS 33: Phát hiện phiên dữ liệu cũ, không ghi đè thay đổi ngoài
+PASS 34: Phiên bản mới trên đĩa không bị ghi đè
+PASS 35: Xóa người chưa có kết quả hợp lệ
+PASS 36: Mã đã xóa không được nhập lại
+PASS 37: Khởi động JVM mới vẫn cấp TS004, không dùng lại TS003
+PASS 38: Xóa đề chưa có kết quả
+PASS 39: Mã đề đã xóa được giữ lại
+PASS 40: Đọc có dòng lỗi không thay trạng thái cũ
+PASS 41: Dòng lỗi không bị mất khi thêm/lưu
+PASS 42: Đọc lại thành công mở lại khả năng ghi
+PASS 43: UTF-8 hỏng không xóa bộ nhớ
+PASS 44: Đọc file kiểm tra mã và tên như constructor
+PASS 45: NaN từ file bị từ chối
+PASS 46: Ngày sinh tương lai từ file bị từ chối
+PASS 47: Chặn xóa môn còn đề/câu hỏi
+PASS 48: Chặn xóa câu đang nằm trong đề
+PASS 49: Chặn đổi môn câu hỏi trong đề
+PASS 50: Chặn thêm câu tham chiếu môn thiếu
+PASS 51: Chặn đề thiếu câu hỏi
+PASS 52: Chặn đề chứa câu khác môn
+PASS 53: Thêm kết quả có snapshot hợp lệ
+PASS 54: Chặn xóa thí sinh/đề có lịch sử
+PASS 55: Chặn đổi đề đã có kết quả
+PASS 56: Chặn thay câu hỏi thuộc đề có lịch sử
+PASS 57: Từ chối điểm mâu thuẫn số câu đúng
+PASS 58: Lưu điểm từng phần kèm chi tiết
+PASS 59: Đọc lại giữ chi tiết và điểm từng phần
+PASS 60: Không sửa điểm bài chấm tự động
+PASS 61: Đổi lớp hiện tại không đổi lớp lịch sử
+PASS 62: Thống kê sử dụng lớp lúc thi
+PASS 63: Snapshot câu hỏi không lộ đối tượng có thể sửa
+PASS 64: Từ chối điểm không khớp chi tiết bài làm
+PASS 65: Nâng cấp dữ liệu cũ không bịa câu trả lời
+PASS 66: Nâng cấp lặp lại không thay file; có bản sao cũ
+PASS 67: Kết quả chưa ghi được vẫn giữ để thử lại
+PASS 68: Thử lại lưu kết quả thành công
+PASS 69: Bảng và chi tiết dùng cùng quy tắc xếp hạng
+PASS 70: Xuất báo cáo không thay System.out
+PASS 71: Đường dẫn báo cáo lỗi trả false
+PASS 72: Thiết bị không ghi được không báo thành công
+PASS 73: Đọc và nâng cấp đủ 150 kết quả mẫu
+PASS 74: Lỗi liên kết khi đọc lại khóa ghi cả bộ dữ liệu
+PASS 75: Hết giờ tự lưu dù chưa có thêm dữ liệu nhập
+PASS 76: Đáp án muộn bị bỏ, không trở thành lệnh menu
+PASS 77: Bài hết giờ có điểm và snapshot đầy đủ
+ALL PASS: 77 kiểm tra. Dữ liệu dự án không bị thay đổi.
+
+Luồng qua menu:
+PASS all list menus and all 10 statistics functions
+PASS subject CRUD/search
+PASS student CRUD/search
+PASS teacher CRUD/search
+PASS question CRUD/search
+PASS create multiple-answer and true-false through menus
+PASS exam CRUD/search
+PASS manual result CRUD/search retains snapshot
+PASS exam validation, full score and review persisted detail
+PASS partial scoring remains 9 points and 4/5 fully correct
+PASS skipped answers save 0 with full snapshots
+PASS EOF during exam submits completed answers
+PASS block related deletions and historical edits without dangling references
+PASS cancel independent deletion
+PASS historical class survives current class edit
+ALL PASS: 15 console scenarios
+
+Bài thi 1 phút trên ứng dụng thật:
+{
+  "elapsed_seconds": 62.0,
+  "auto_saved_with_stdin_open": true,
+  "score": 0.0,
+  "full_detail_fields": true,
+  "main_menu_shown_after_timeout": true,
+  "late_line_discarded_and_menu_works": true
+}
+
+PASS: Java 17 JAR starts without external classpath, loads 50/60/80/50/150 and exits normally.
+
